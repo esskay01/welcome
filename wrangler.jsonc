@@ -17,7 +17,7 @@
   ],
   "routes": [
     {
-      "pattern": "welcome.sksap.com",
+      "pattern": "invitation.sksap.com",
       "custom_domain": true
     }
   ]
